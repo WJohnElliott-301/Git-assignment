@@ -1,0 +1,5 @@
+FROM ubuntu:latest
+WORKDIR /helloworld
+COPY helloworld /helloworld/helloworld
+RUN chmod +x /helloworld/helloworld
+ENTRYPOINT ["/helloworld/helloworld"]
